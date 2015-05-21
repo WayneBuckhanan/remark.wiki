@@ -207,7 +207,7 @@ def add(a,b)
 end
 ```</pre>
 
-A default highlighting language may be configured using the [[highlightLanguage|Configuration-Options#wiki-highlighting]] configuration option. Specifying a language on a code block will override the default.
+A default highlighting language may be configured using the [[highlightLanguage|Configuration#highlighting]] configuration option. Specifying a language on a code block will override the default.
 
 ### Line Highlighting
 
