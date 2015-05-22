@@ -114,6 +114,18 @@ background-repeat: no-repeat;
 background-size: contain;      /* applied using JavaScript only if background-image is larger than slide */
 ```
 
+### count
+
+The `count` property allows for specific slides not to be included in the slide count, which is by default displayed in the lower right corner of the slideshow:
+
+```markdown
+count: false
+
+This slide will not be counted.
+```
+
+When the [countIncrementalSlides](Configuration#general) configuration option is enabled, all [incremental slides](Markdown#incremental-slides) will automatically have the `count: false` slide property set.
+
 ### template
 
 The `template` property names another slide to be used as a template for the current slide:
