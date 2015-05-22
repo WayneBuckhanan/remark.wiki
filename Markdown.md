@@ -43,6 +43,8 @@ The above text expands into the following:
 
 Empty lines before and after the two dashes are of significance as the preceding newline character is omitted to enable adding to the last line of the previous slide. Thus, as the extra bullet point in the above example needs to go on a separate line, an extra line is added after the two dashes to force a newline. Without the extra line, the resulting text would have been `- bullet 1- bullet 2`.
 
+By default, incremental slides are counted just like ordinary slides. By using the [count](Markdown#count) slide property or [countIncrementalSlides](Configuration#general) configuration option, excluding either single slides or all incremental slides from the slide count is possible.
+
 ## Slide Properties
 
 Initial lines of a slide on a key-value format will be extracted as slide properties.
