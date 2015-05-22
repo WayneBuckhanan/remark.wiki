@@ -10,6 +10,7 @@
     * [[name|Markdown#name]]
     * [[class|Markdown#class]]
     * [[background-image|Markdown#background-image]]
+    * [[count|Markdown#count]]
     * [[template|Markdown#template]]
     * [[layout|Markdown#layout]]
   * [[Content classes|Markdown#content-classes]]
