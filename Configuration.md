@@ -55,6 +55,16 @@ Please note that **only the styles and languages listed below** are embedded in 
   * Set highlight style for syntax highlighting
   * Default: `default`
   * Alternatives: `arta`, `ascetic`, `dark`, `default`, `far`, `github`, `googlecode`, `idea`, `ir_black`, `magula`, `monokai`, `rainbow`, `solarized_dark`, `solarized_light`, `sunburst`, `tomorrow`, `tomorrow-night-blue`, `tomorrow-night-bright`, `tomorrow-night`, `tomorrow-night-eighties`, `vs`, `zenburn`.
+<br /><br />
+* `highlightLines`
+  * Highlight background of code lines prefixed with *
+  * Default: `false`
+  * Alternatives: `true`, `false`
+<br /><br />
+* `highlightSpanes`
+  * Highlight background of code spans defined by the content between backticks
+  * Default: `false`
+  * Alternatives: `true`, `false`
 
 ## API
 
