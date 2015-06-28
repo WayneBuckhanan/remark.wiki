@@ -61,7 +61,7 @@ Please note that **only the styles and languages listed below** are embedded in 
   * Default: `false`
   * Alternatives: `true`, `false`
 <br /><br />
-* `highlightSpanes`
+* `highlightSpans`
   * Highlight background of code spans defined by the content between backticks
   * Default: `false`
   * Alternatives: `true`, `false`
