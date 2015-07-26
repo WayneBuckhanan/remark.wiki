@@ -196,7 +196,7 @@ Multiple layout slides may be defined throughout the slideshow to define a commo
 
 ## Content Classes
 
-Any occurences of one or more dotted CSS class names followed by square brackets are replaced with the contents of the brackets with the specified classes applied:
+Any occurrences of one or more dotted CSS class names followed by square brackets are replaced with the contents of the brackets with the specified classes, as ```<span>``` tags, applied:
 
     .footnote[.red.bold[*] Important footnote]
 
@@ -207,6 +207,27 @@ Resulting HTML extract:
     </span>
 
 Content classes available include `left`, `center` and `right`, which may be used to [[align text blocks|Formatting#text-block-alignment]].
+
+If you wish to have ```<div>``` tags instead, separate your content on new lines a follows:
+
+    .footnote[.red.bold[*]
+    Important footnote]
+
+    .footnote[
+    .red.bold[
+    *]Important footnote]
+
+Resulting HTML:
+
+    <div class="footnote">
+      <span class="red bold">*</span>
+      Important footnote
+    </div>
+
+    <div class="footnote">
+      <div class="red bold">*</div>
+      Important footnote
+    </div>
 
 ## Syntax Highlighting
 
