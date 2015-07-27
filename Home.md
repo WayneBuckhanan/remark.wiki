@@ -98,12 +98,4 @@ var slideshow = remark.create({
 });
 ```
 
-When using an external markdown file, remark will create a `div.remark-slides-area` element itself, so you can delete the following element from the `index.html`:
-
-```html
-<textarea id="source">
-[...]
-</textarea>
-```
-
-When working locally, with your slideshow HTML opened directly from disk, using the `sourceUrl` won't work out of the box. This requires hosting your files using a web server, e.g. by running `python3 -m http.server` in the directory of the `index.html`. There are [many of other ways to starting a static webserver](https://gist.github.com/willurd/5720255). With a web server started, you should be able to access your files via [http://localhost:8000](http://localhost:8000).
+When working locally, with your slideshow HTML opened directly from disk, using the `sourceUrl` won't work out of the box. This requires hosting your files using a web server, which can be accomplished in [multiple ways](https://gist.github.com/willurd/5720255), e.g. by running `python -m http.server` in the directory of your `index.html` file. With a web server up and running, say on port 8000, you should be able to access your files via [http://localhost:8000](http://localhost:8000).
