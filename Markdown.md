@@ -229,6 +229,16 @@ Resulting HTML:
       Important footnote
     </div>
 
+In case of nested brackets, you can use [HTML codes](http://www.ascii.cl/htmlcodes.htm):
+
+    .footnote[.red.bold[*] Opening bracket: &amp;#91;]
+
+Resulting HTML extract:
+
+    <span class="footnote">
+      <span class="red bold">*</span> Opening bracket: [
+    </span>
+
 ## Syntax Highlighting
 
 Github Flavored Markdown ([GFM](http://github.github.com/github-flavored-markdown/)) fenced code blocks are the preferred way of creating code blocks, easily letting you specify the highlighting language:
