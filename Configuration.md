@@ -121,7 +121,7 @@ Read more about [[naming slides|Markdown#name]].
 After creating your slideshow, a helper function like the one below can be used to automatically navigate through the slides:
 
 ```javascript
-var slideshow = remark.create({
+var slideshow = remark.create();
 
 // every 8 seconds (change to your desired interval), fire the helper function
 setInterval(function () {carousel(slideshow)}, 8000);
