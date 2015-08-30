@@ -116,6 +116,27 @@ slideshow.resume();
 
 Read more about [[naming slides|Markdown#name]].
 
+#### Using Javascript to Create a Continuously Looping Slideshow
+
+After creating your slideshow, a helper function like the one below can be used to automatically navigate through the slides:
+
+```javascript
+var slideshow = remark.create({
+
+// every 8 seconds (change to your desired interval), fire the helper function
+setInterval(function () {carousel(slideshow)}, 8000);
+
+	function carousel(varObject) {
+		var slideCount = varObject.getSlideCount()-1;
+		var currentSlide = varObject.getCurrentSlideIndex();
+		// if the slideshow is on the last slide, go back to the first slide; if not, call gotoNextSlide();
+		if (currentSlide == slideCount) {
+			varObject.gotoFirstSlide();
+		}
+		else { varObject.gotoNextSlide(); }
+	}
+```
+
 #### Events
 
 Upon navigation (and later, other stuff as well), events are emitted from the slideshow:
