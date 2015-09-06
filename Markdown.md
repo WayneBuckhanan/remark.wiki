@@ -63,6 +63,8 @@ A slide name may be used to:
 
  - Link to a slide using URL fragment, i.e. `slideshow.html#agenda`
 
+ - Link from slide to slide, i.e. "... next on `[tonight's agenda](#agenda)` special guest: Ole Bang!"
+
  - Navigate to a slide using the [[API|Configuration#api]], i.e. `slideshow.gotoSlide('agenda')`
 
  - Identify slide DOM element, either for scripting or styling purposes:
