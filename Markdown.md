@@ -45,6 +45,19 @@ Empty lines before and after the two dashes are of significance as the preceding
 
 By default, incremental slides are counted just like ordinary slides. By using the [count](Markdown#count) slide property or [countIncrementalSlides](Configuration#general) configuration option, excluding either single slides or all incremental slides from the slide count is possible.
 
+## Slide Notes
+
+A line containing three question marks, represents a separator of content and note of the slide:
+
+```markdown
+# Slide
+
+Some content.
+
+???
+Some note.
+```
+
 ## Slide Properties
 
 Initial lines of a slide on a key-value format will be extracted as slide properties.
