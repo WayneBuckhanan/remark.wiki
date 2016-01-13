@@ -1,4 +1,4 @@
-You can use Remark with Jekyll quite easily.
+You can use Remark with [Jekyll](http://jekyllrb.com) quite easily.
 
 Create an html file (the file in this example is default-presentation.html) containing your presentation.
 
