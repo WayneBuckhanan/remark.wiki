@@ -18,6 +18,7 @@
   * [[Syntax Highlighting|Markdown#syntax-highlighting]]
 * [[Configuration]]
   * [[API|Configuration#api]]
+* [[Using with Jekyll]]
 * [[Examples]]
 * [[Contributing]]
   * [[Building|Contributing#building]]
