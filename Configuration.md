@@ -43,12 +43,10 @@ var slideshow = remark.create({
 
 Highlighting is done using [Highlight.js](http://softwaremaniacs.org/soft/highlight/en/). Check out the demo/test page for the [available styles and languages](http://softwaremaniacs.org/media/soft/highlight/test.html). 
 
-Please note that **only the styles and languages listed below** are embedded in the standard remark build.
-
 * `highlightLanguage`
   * Set default language for syntax highlighting
   * Default: - (no highlighting)
-  * Alternatives: `javascript`, `ruby`, `python`, `bash`, `java`, `php`, `perl`, `cpp`, `objectivec`, `cs`, `sql`, `xml`, `css`, `scala`, `coffeescript`, `lisp`, `clojure`, `http`.
+  * Alternatives: `javascript`, `ruby`, `python`, ... (see available [language definitions](https://github.com/isagalaev/highlight.js/tree/master/src/languages) for Highlight.js)
   * To disable automatic highlighting, use `no-highlight`
 <br /><br />
 * `highlightStyle`
