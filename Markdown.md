@@ -269,7 +269,7 @@ A default highlighting language may be configured using the [[highlightLanguage|
 
 ### Line Highlighting
 
-Lines prefixed with `*` will automatically get highlighted with a yellow background, which can be handy for
+With the [highlightLines](https://github.com/gnab/remark/wiki/Configuration#highlighting) configuration option enabled, lines prefixed with `*` will get highlighted with a yellow background, which can be handy for
 bringing attention to specific parts of code snippets, i.e.:
 
 <pre>
@@ -282,3 +282,5 @@ end
 
 Notice how there is no return statement.
 ```</pre>
+
+This functionality is disabled by default.
