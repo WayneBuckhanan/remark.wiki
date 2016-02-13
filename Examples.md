@@ -1,7 +1,7 @@
 ### Integration
 
 * [[Latex using MathJax]]
-* [Colured Terminal Listings](http://joshbode.github.com/remark/ansi.html)
+* [Coloured Terminal Listings](http://joshbode.github.com/remark/ansi.html)
 
 ### Tools
 
