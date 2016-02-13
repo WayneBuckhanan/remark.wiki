@@ -1,4 +1,4 @@
-To render beautiful diagrams and flowcharts, one can use the [Mermaid](https://github.com/knsv/mermaid) library.
+To render beautiful graphs, sequence and Gantt diagrams and flowcharts, one can use the [Mermaid](https://github.com/knsv/mermaid) library.
 
 Required steps:
 
