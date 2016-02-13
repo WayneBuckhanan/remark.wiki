@@ -19,6 +19,6 @@
 * [[Configuration]]
   * [[API|Configuration#api]]
 * [[Using with Jekyll]]
-* [[Examples]]
+* [[Integration with external libraries and tools]]
 * [[Contributing]]
   * [[Building|Contributing#building]]
