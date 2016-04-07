@@ -1,5 +1,6 @@
 ### Integration
 
+* [[LaTeX Using KaTeX]]
 * [[LaTeX using MathJax]]
 * [[Adding graphs via Mermaid]]
 * [Coloured Terminal Listings](http://joshbode.github.com/remark/ansi.html)
