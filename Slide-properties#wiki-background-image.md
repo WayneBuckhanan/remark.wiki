@@ -1,1 +1,1 @@
-![](https://github.com/kriji98/whattocook_prealpha/blob/master/image/wiki.jpg)
+background-image: wiki.jpg
