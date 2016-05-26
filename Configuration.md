@@ -157,7 +157,7 @@ A slide has the following format:
 
 ```javascript
 {
-  // Function returning the slides number (1..N, where N is the number of slides)
+  // Function returning the slides number (0..N-1, where N is the number of slides)
   getSlideIndex: function (),
 
   // The notes for the slide
