@@ -171,6 +171,6 @@ A slide has the following format:
   },
   
   // The Markdown representing the slide
-  source: <string>
+  content: <string>
 }
 ```
