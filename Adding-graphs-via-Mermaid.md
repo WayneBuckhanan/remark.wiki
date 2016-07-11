@@ -25,4 +25,6 @@ Required steps:
 
 Current limitations:
 
-* Multiple graphs/sequence diagrams per slideshow do not interact with each other gracefully (bug report not yet posted to Mermaid) - possibly because of id autonaming and resulting conflicts in rendering. 
+* Multiple graphs/sequence diagrams per slideshow do not interact with each other gracefully (bug report not yet posted to Mermaid) - possibly because of id autonaming and resulting conflicts in rendering.
+
+UPDATE: https://github.com/knsv/mermaid/issues/360
