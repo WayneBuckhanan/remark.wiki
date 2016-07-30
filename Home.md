@@ -99,3 +99,14 @@ var slideshow = remark.create({
 ```
 
 When working locally, with your slideshow HTML opened directly from disk, using the `sourceUrl` won't work out of the box. This requires hosting your files using a web server, which can be accomplished in [multiple ways](https://gist.github.com/willurd/5720255), e.g. by running `python -m http.server` in the directory of your `index.html` file. With a web server up and running, say on port 8000, you should be able to access your files via [http://localhost:8000](http://localhost:8000).
+
+### Offline use without an internet connection
+
+See the following:
+
+ * https://github.com/gnab/remark/issues/194#issuecomment-77531008
+ * https://github.com/gnab/remark/issues/222
+ * https://github.com/gnab/remark/issues/234#issuecomment-106193838
+ * https://github.com/gnab/remark/issues/244
+ * https://github.com/gnab/remark/blob/develop/boilerplate-local.html
+ * https://github.com/gnab/remark/blob/develop/boilerplate-single.html
