@@ -48,7 +48,7 @@ And then make a layout for the presentation in `_layouts` (here named presentati
       </head>
       <body>
         <textarea id="source">
-      {{ content }}
+    {{ content }}
         </textarea>
         <script src="https://gnab.github.io/remark/downloads/remark-latest.min.js" type="text/javascript">
         </script>
