@@ -207,6 +207,10 @@ Or, when set to false, reverts to using no default template.
 
 Multiple layout slides may be defined throughout the slideshow to define a common template for a series of slides.
 
+### exclude
+
+The `exclude` property, when set to `true`, hides a slide.  It is a way to filter that slide out so that it is not used at all in rendering.
+
 ## Content Classes
 
 Any occurrences of one or more dotted CSS class names followed by square brackets are replaced with the contents of the brackets with the specified classes, as ```<span>``` tags, applied:
