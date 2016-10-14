@@ -4,9 +4,10 @@ A simple, in-browser, Markdown-driven slideshow tool targeted at people who know
 
 It takes only a few, simple steps to get up and running with remark:
 
-1. Create a HTML file to contain your slideshow
+1. Create a HTML file to contain your slideshow (like boilerplate below)
 2. Open the HTML file in a decent browser
 3. Edit the Markdown and/or CSS styles as needed, save and refresh!
+4. Press C to clone a display; then press P to switch to presenter mode
 
 Below is a boilerplate HTML container to get you started:
 
@@ -102,7 +103,9 @@ When working locally, with your slideshow HTML opened directly from disk, using 
 
 ### Offline use without an internet connection
 
-See the following:
+For simple cases, you can start with the boilerplate-local.html file, and include the remark.js file in the script src element at the bottom.  boilerplate-single.html includes the entire JS inline with the HTML.
+
+For more advanced use offline:
 
  * https://github.com/gnab/remark/issues/194#issuecomment-77531008
  * https://github.com/gnab/remark/issues/222
