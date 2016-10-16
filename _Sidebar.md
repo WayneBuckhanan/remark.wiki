@@ -19,6 +19,7 @@
 * [[Configuration]]
   * [[API|Configuration#api]]
 * [[Presentation mode]]
+* [[Keyboard shortcuts]]
 * [[Using with Jekyll]]
 * [[Integration with external libraries and tools]]
 * [[Contributing]]
