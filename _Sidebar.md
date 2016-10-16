@@ -18,6 +18,7 @@
   * [[Syntax Highlighting|Markdown#syntax-highlighting]]
 * [[Configuration]]
   * [[API|Configuration#api]]
+* [[Presentation mode]]
 * [[Using with Jekyll]]
 * [[Integration with external libraries and tools]]
 * [[Contributing]]
