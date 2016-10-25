@@ -53,3 +53,18 @@ This will bundle [Highlight.js](http://softwaremaniacs.org/soft/highlight/en/) i
   }
 }
 ```
+
+#### Excluding highlighter from build
+
+By setting the `config.highlighter` property to `false`, an empty highlighter skeleton will be inserted instead of Highlight.js when triggering the `highlighter` target, effectively causing Highlight.js to be excluded from the build:
+
+```json
+{
+  ...
+  "config": {
+    "highlighter": false
+  }
+}
+```
+
+If you will be using remark without any code that needs to be syntax highlighted, this lets you build a light-weight version (remark.min.js ~62 kB).
