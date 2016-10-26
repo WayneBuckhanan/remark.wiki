@@ -91,7 +91,7 @@ $ node make minify
 
 This will build a minified version of remark.min.js around 62 KB.
 
-**Note: ** If you intend to use an external highlighter or some other code coloring library in your slideshow, make sure you include the library and its css in the webpage and use the following to start the slideshow
+**Note:** If you intend to use an external highlighter or some other code coloring library in your slideshow, make sure you include the library and its css in the webpage and use the following to start the slideshow
 
 ```js
 window.onload = function() {
