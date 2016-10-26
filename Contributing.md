@@ -68,3 +68,34 @@ By setting the `config.highlighter` property to `false`, an empty highlighter sk
 ```
 
 If you will be using remark without any code that needs to be syntax highlighted, this lets you build a light-weight version (remark.min.js ~62 kB).
+
+Specifically, make sure you download at least commit **3adfe3d9f0dbbc123d65b7a5e421526814424a1e** or later (check like so)
+
+    $ git log
+    commit 3adfe3d9f0dbbc123d65b7a5e421526814424a1e
+    Author: Ole Petter Bang <olepbang@gmail.com>
+    Date:   Tue Oct 25 22:00:46 2016 +0000
+
+        #379: Enable excluding highlight.js from build.
+
+Then add `"config" : { "highlighter": false }` to **package.json** as shown above. Then run the following commands
+
+    $ node make highlighter
+    $ node make lint
+    $ node make build
+    $ node make minify
+
+This will build a minified version of remark.min.js around 62 KB.
+
+**Note: ** If you intend to use an external highlighter or some other code coloring library in your slideshow, make sure you include the library and its css in the webpage and use the following to start the slideshow
+
+	window.onload = function() {
+		var slideshow = remark.create({
+                … options …
+		});
+
+                // highlight any code in the current slide
+		slideshow.on('showSlide', function (slide) {
+			hljs.initHighlighting();
+		});
+	}
