@@ -15,7 +15,7 @@ MathJax is fairly easily integratable with remark, as shown on [[LaTeX Using Mat
 
 class: center, middle
 
-# \(\LaTeX{}\) in remark
+# \(\KaTeX{}\) in remark
 
 ---
 
