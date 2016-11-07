@@ -32,16 +32,17 @@ $$e^{i\pi} + 1 = 0$$
     <script src="https://gnab.github.io/remark/downloads/remark-latest.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.5.1/katex.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.5.1/contrib/auto-render.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.5.1/katex.min.css">
     <script type="text/javascript">
       var slideshow = remark.create();
 
       renderMathInElement(document.body);
       // or if you want to use $...$ for math,
-      // renderMathInElement(document.body, {delimiters: [
+      // renderMathInElement(document.body, {delimiters: [ // mind the order of delimiters(!?)
+      //     {left: "$$", right: "$$", display: true},
       //     {left: "$", right: "$", display: false},
-      //     {left: "\\(", right: "\\)", display: false},
       //     {left: "\\[", right: "\\]", display: true},
-      //     {left: "$$", right: "$$", display: true}
+      //     {left: "\\(", right: "\\)", display: false},
       // ]});
     </script>
   </body>
