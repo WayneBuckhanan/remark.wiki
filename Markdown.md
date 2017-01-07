@@ -258,7 +258,7 @@ Resulting HTML extract:
 
 ## Syntax Highlighting
 
-Github Flavored Markdown ([GFM](http://github.github.com/github-flavored-markdown/)) fenced code blocks are the preferred way of creating code blocks, easily letting you specify the highlighting language:
+Github Flavored Markdown ([GFM](https://guides.github.com/features/mastering-markdown/#GitHub-flavored-markdown)) fenced code blocks are the preferred way of creating code blocks, easily letting you specify the highlighting language:
 
 <pre>
 Code:
