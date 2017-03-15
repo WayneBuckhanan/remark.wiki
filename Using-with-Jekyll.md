@@ -1,6 +1,6 @@
 You can use Remark with [Jekyll](http://jekyllrb.com) quite easily.
 
-Create an html file (the file in this example is default-presentation.html) containing your presentation.
+Create an html file (has to end in .html for it to be rendered correctly by Jekyll) (the file in this example is default-presentation.html) containing your presentation.
 
     ---
     layout: presentation
