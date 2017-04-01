@@ -58,6 +58,24 @@ Some content.
 Some note.
 ```
 
+## Comments
+
+If you want to leave a comment in your markdown, but not render it in the Slide Notes, you can use either of the two following methods. The HTML style comment will be available in the page's source in the browser, while the empty link will not be.
+
+### HTML
+
+```markdown
+<!---
+I'm a comment.
+--->
+```
+
+### Empty Link
+
+```markdown
+[//]: # (I'm a comment)
+```
+
 ## Slide Properties
 
 Initial lines of a slide on a key-value format will be extracted as slide properties.
