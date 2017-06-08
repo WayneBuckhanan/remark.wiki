@@ -60,9 +60,22 @@ Highlighting is done using [Highlight.js](http://softwaremaniacs.org/soft/highli
   * Alternatives: `true`, `false`
 <br /><br />
 * `highlightSpans`
-  * Highlight background of code spans defined by the content between backticks
-  * Default: `false`
-  * Alternatives: `true`, `false`
+  * Inside code blocks, highlight (the background of) content between special delimiters.
+  * Default: `false` (off)
+  * Alternatives:
+    * `true`: use `` `backticks` `` as delimiters.
+    * A regular expression: define your own delimiters. Whatever the regular expression matches is replaced with a highlight that wraps what the one and only capture group matches.
+  * Example:
+    * Configuration: `highlightSpans: /«([^»]+?)»/g`
+    * Code block where `x**2` and `y**2` are highlighted:
+      ````js
+      ```js
+      // Exponentiation operator in use:
+      function dist(x, y) {
+        return Math.sqrt(«x**2» + «y**2»);
+      }
+      ```
+      ````
 
 ## API
 
