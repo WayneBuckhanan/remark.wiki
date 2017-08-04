@@ -15,14 +15,14 @@ MathJax is fairly easily integratable with remark, as shown on [[LaTeX Using Mat
 
 class: center, middle
 
-# \(\KaTeX{}\) in remark
+# \\(\KaTeX{}\\) in remark
 
 ---
 
 # Display and Inline
 
-1. This is an inline integral: \(\int_a^bf(x)dx\)
-2. More \(x={a \over b}\) formulae.
+1. This is an inline integral: \\(\int_a^bf(x)dx\\)
+2. More \\(x={a \over b}\\) formulae.
 
 Display formula:
 
