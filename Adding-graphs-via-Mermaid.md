@@ -15,11 +15,13 @@ Required steps:
 * In any slide, add the flowchart by putting graph description (on a separate line) like this:
 
     ```
-    .mermaid[graph LR
+    <div class="mermaid">
+    graph LR
             A-->B
             B-->C
             C-->A
-            D-->C]
+            D-->C
+    </div>
     ```
 * Enjoy!
 
