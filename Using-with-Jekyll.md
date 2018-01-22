@@ -59,3 +59,23 @@ And then make a layout for the presentation in `_layouts` (here named presentati
     </html>
 
 Run `jekyll serve` or `jekyll build` and you're good to go!
+
+### Serving from a project folder
+
+When serving a Jekyll page from a project folder within an account, assets and other relative links can break either when previewing on localhost or when pushed to the GitHub repo because of how Jekyll builds the file structure. The following workaround is adapted from a response to [Issue #332 ](https://github.com/jekyll/jekyll/issues/332#issuecomment-18952908).
+
+If you are using the standard URL for a GitHub Pages project (`username.github.io/project-name/`), here is one approach to the problem of locating assets within a Jekyll project.
+
+In `\_config.yml`, set the `baseurl` option to `/project-name` where the project name is the name of the repository. Keep the leading slash and be sure to exclude any trailing slash.
+
+To create relative links to assets (Javascript or CSS files, images, videos, etc.), reference them using the `site.baseurl` variable: `{{ site.baseurl}}/path/to/file.jpg`. Do not forget the slash between the variable and the rest of the file path.
+
+Permalinks or internal links to posts should use `{{ site.baseurl }}{{ post.url }}` with no slash between variables.
+
+To work using localhost, override the baseurl option with an empty string. Run `jekyll serve` from the command line with the following:
+
+```
+jekyll serve --baseurl ""
+```
+
+The required folder for the built page on GitHub Pages should not interfere with the localhost:4000 version of the page. It also allows GitHub to properly build the live page.
