@@ -64,3 +64,29 @@ background-image: url(image.jpg)
 ```
 
 The background image will by default be centered both horizontally and vertically on the slide, and scaled down to fit if it is larger than the slide.
+
+## Video
+
+There are multiple ways to include embedded video within a Remark presentation. Embed code from YouTube or others sites work as is:
+
+```html
+class: middle, center
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/5eLcHJLDlI8" frameborder="0" allow="encrypted-media" allowfullscreen></iframe>
+
+### Video example from YouTube
+```
+
+HTML5 code also works as a way to embed files from the `assets` folder (or elsewhere).
+
+```html
+class: middle, center
+
+<video width="560" height="420" controls>
+    <source src="{{ site.baseurl }}/assets/video_example.mp4" type="video/mp4">
+</video>
+
+### iframe video test
+```
+
+Use the `autoplay` function within the video tag to enable autoplay: `<video width="560" height="420" controls autoplay>`.
