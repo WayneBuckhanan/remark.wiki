@@ -62,7 +62,7 @@ Run `jekyll serve` or `jekyll build` and you're good to go!
 
 ### Serving from a project folder
 
-When serving a Jekyll page from a project folder within an account, assets and other relative links can break either when previewing on localhost or when pushed to the GitHub repo because of how Jekyll builds the file structure. The following workaround is adapted from a response to [Issue #332 ](https://github.com/jekyll/jekyll/issues/332#issuecomment-18952908).
+When serving a Jekyll page from a project folder within an account, assets and other relative links can break either when previewing on localhost or when pushed to the GitHub repo because of how Jekyll builds the file structure. The following workaround is adapted from a response to [Jekyll Issue #332 ](https://github.com/jekyll/jekyll/issues/332#issuecomment-18952908).
 
 If you are using the standard URL for a GitHub Pages project (`username.github.io/project-name/`), here is one approach to the problem of locating assets within a Jekyll project.
 
