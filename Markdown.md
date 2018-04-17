@@ -302,7 +302,7 @@ def add(a,b)
 *  a + b
 end
 
-Notice how there is no return statement.
+# Notice how there is no return statement.
 ```</pre>
 
 This functionality is disabled by default.
