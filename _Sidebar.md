@@ -4,6 +4,7 @@
 * [[Formatting]]
   * [[Alignment|Formatting#alignment]]
   * [[Images|Formatting#images]]
+  * [[Videos|Formatting#video]]
 * [[Markdown]]
   * [[Slide Separators|Markdown#slide-separators]]
   * [[Slide Notes|Markdown#slide-notes]]
