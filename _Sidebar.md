@@ -22,6 +22,7 @@
 * [[Presentation mode]]
 * [[Keyboard shortcuts]]
 * [[Using with Jekyll]]
+* [[Using with Hugo]]
 * [[Integration with external libraries and tools]]
 * [[Contributing]]
   * [[Building|Contributing#building]]
