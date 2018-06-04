@@ -9,4 +9,4 @@ All of these shortcuts can also be seen during a presentation by pressing **H** 
 * **p**: Toggle PresenterMode
 * **f**: Toggle Fullscreen
 * **t**: Reset presentation timer
-* **1-9**: Jump to slide #
+* **&lt;number&gt;** + **&lt;Return&gt;**: Jump to slide &lt;number&gt;
