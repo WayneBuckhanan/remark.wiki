@@ -41,7 +41,7 @@ var slideshow = remark.create({
 
 ### <a name="highlighting">Highlighting</a>
 
-Highlighting is done using [Highlight.js](http://softwaremaniacs.org/soft/highlight/en/). Check out the demo/test page for the [available styles and languages](http://softwaremaniacs.org/media/soft/highlight/test.html). 
+Highlighting is done using [Highlight.js](https://highlightjs.org/). Check out the demo/test page for the [available styles and languages](https://highlightjs.org/static/demo/). 
 
 * `highlightLanguage`
   * Set default language for syntax highlighting
