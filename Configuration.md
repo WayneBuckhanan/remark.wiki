@@ -24,7 +24,7 @@ var slideshow = remark.create({
     // Enable or disable navigation using click
     // Default: false
     // Alternatives: true
-    click: false
+    click: false,
   },
 
   // Customize slide number label, either using a format string..
@@ -36,6 +36,16 @@ var slideshow = remark.create({
 
   // Enable or disable counting of incremental slides in the slide counting
   countIncrementalSlides: true
+
+  // Provide a source markdown for slides explicitly as an option instead of the textarea with id="source"
+  // Default: undefined
+  // Alternatives: 'Slide 1\n---\nSlide 2', ...
+  source: undefined
+
+  // Read source markdown for slides from URL (local or external) instead of the textarea with id="source"
+  // Default: undefined
+  // Alternatives: 'some_file.md', 'https://example.host.com/file.md', ...
+  sourceUrl: undefined
 }); 
 ```
 
