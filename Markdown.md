@@ -295,7 +295,7 @@ With the [highlightLines](https://github.com/gnab/remark/wiki/Configuration#high
 bringing attention to specific parts of code snippets, i.e.:
 
 <pre>
-Implicit return statment:
+Implicit return statement:
 
 ```ruby
 def add(a,b)
