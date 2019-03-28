@@ -306,5 +306,3 @@ end
 ```</pre>
 
 This functionality is disabled by default.
-
-be careful
