@@ -58,7 +58,7 @@ Some content.
 Some note.
 ```
 
-
+A notes open version of a slide show can be shared by sharing the url with #p1 appended. Such as remarkjs.com/#p1.
 
 ## Comments
 
