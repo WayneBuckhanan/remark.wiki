@@ -91,7 +91,7 @@ var slideshow = remark.create({
 
 #### External Markdown
 
-Depending on your preference, you might want to keep the Markdown source in a separate file. Using the `sourceUrl` field, an URL may be specified which will get loaded synchronously and used instead of the two former options:
+Depending on your preference, you might want to keep the Markdown source in a separate file. Using the `sourceUrl` field, a URL may be specified which will get loaded synchronously and used instead of the two former options:
 
 ```javascript
 var slideshow = remark.create({
