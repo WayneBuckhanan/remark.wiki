@@ -110,7 +110,6 @@ For more advanced use offline:
  * https://github.com/gnab/remark/issues/194#issuecomment-77531008
  * https://github.com/gnab/remark/issues/222
  * https://github.com/gnab/remark/issues/234#issuecomment-106193838
-
  * https://github.com/gnab/remark/blob/develop/boilerplate-local.html
  * https://github.com/gnab/remark/blob/develop/boilerplate-single.html
  * https://github.com/BenTearzz/RemarkPortable
