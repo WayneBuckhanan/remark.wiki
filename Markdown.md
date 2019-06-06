@@ -47,7 +47,7 @@ By default, incremental slides are counted just like ordinary slides. By using t
 
 ## Slide Notes
 
-A line containing three question marks, represents a separator of content and note of the slide:
+A line containing three question marks represents a separator of content and note of the slide:
 
 ```markdown
 # Slide
@@ -60,18 +60,6 @@ Some note.
 
 A notes open version of a slide show can be shared by sharing the url with #p1 appended. Such as remarkjs.com/#p1.
 
-## Comments
-
-If you want to leave a comment in your markdown, but not render it in the Slide Notes, you can use either of the two following methods. The HTML style comment will be available in the page's source in the browser, while the empty link will not be.
-
-### HTML
-
-```markdown
-<!---
-I'm a comment.
---->
-```
-
 With Incremental Slides the notes go after each increment
 
 ```markdown
@@ -82,6 +70,18 @@ notes for hello
 World
 ???
 notes for world
+```
+
+## Comments
+
+If you want to leave a comment in your markdown, but not render it in the Slide Notes, you can use either of the two following methods. The HTML style comment will be available in the page's source in the browser, while the empty link will not be.
+
+### HTML
+
+```markdown
+<!---
+I'm a comment.
+--->
 ```
 
 ### Empty Link
